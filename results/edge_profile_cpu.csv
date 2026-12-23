@@ -1,0 +1,7 @@
+model,device,params,gmacs,gflops,peak_vram_mb,latency_median_ms,warmup,iters
+vit_tiny(linear),cpu,5525190,1.073,2.1459,0.0,44.748,10,15
+vit_tiny(repwave)[train],cpu,5482998,1.106,2.2121,0.0,65.248,10,15
+vit_tiny(repwave)[deploy],cpu,5480838,1.0987,2.1974,0.0,59.845,10,15
+early_conv_vit,cpu,5633694,1.1592,2.3184,0.0,50.163,10,15
+swin_tiny,cpu,27523968,4.3711,8.7422,0.0,208.047,10,15
+convnext_tiny,cpu,27824742,4.4548,8.9096,0.0,147.413,10,15

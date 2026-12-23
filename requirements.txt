@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+scikit-learn
+scipy
+medmnist
+thop
+matplotlib
+pandas
+pytest
